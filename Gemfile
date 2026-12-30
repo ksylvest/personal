@@ -11,12 +11,10 @@ gem "thruster", require: false
 
 gem "erroneous"
 gem "foreman"
-gem "hiredis"
 gem "kaminari"
 gem "progress"
 gem "propshaft"
 gem "redcarpet"
-gem "redis"
 gem "rouge"
 
 gem "cloudflare-ips"
