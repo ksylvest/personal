@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-ruby "4.0.9"
+ruby "4.1.0"
 
 gem "rails"
 
@@ -11,12 +11,10 @@ gem "thruster", require: false
 
 gem "erroneous"
 gem "foreman"
-gem "hiredis"
 gem "kaminari"
 gem "progress"
 gem "propshaft"
 gem "redcarpet"
-gem "redis"
 gem "rouge"
 
 gem "cloudflare-ips"
